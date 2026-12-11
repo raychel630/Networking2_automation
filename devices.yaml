@@ -1,0 +1,22 @@
+devices:
+- name: R1
+  device_type: cisco_ios
+  host: 10.180.85.242
+  username: admin
+  password: CHANGE_ME
+  secret: CHANGE_ME
+  port: 22
+- name: R2
+  device_type: cisco_ios
+  host: 10.180.85.243
+  username: admin
+  password: CHANGE_ME
+  secret: CHANGE_ME
+  port: 22
+- name: SW1
+  device_type: cisco_ios
+  host: 10.180.85.241
+  username: admin
+  password: CHANGE_ME
+  secret: CHANGE_ME
+  port: 22
